@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SinfPaths</key>
+	<array>
+		<string>SC_Info/Hunonic2024.sinf</string>
+	</array>
+	<key>SinfReplicationPaths</key>
+	<array>
+		<string>Frameworks/MobileVLCKit.framework/SC_Info/MobileVLCKit.sinf</string>
+		<string>Frameworks/hermes.framework/SC_Info/hermes.sinf</string>
+		<string>PlugIns/ConfigurationIntent.appex/SC_Info/ConfigurationIntent.sinf</string>
+		<string>PlugIns/NotificationService.appex/SC_Info/NotificationService.sinf</string>
+		<string>PlugIns/WidgetIOSExtension.appex/SC_Info/WidgetIOSExtension.sinf</string>
+		<string>SC_Info/Hunonic2024.sinf</string>
+	</array>
+</dict>
+</plist>
